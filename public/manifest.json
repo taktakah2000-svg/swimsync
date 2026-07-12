@@ -1,0 +1,15 @@
+{
+  "name": "SwimSync",
+  "short_name": "SwimSync",
+  "description": "تنسيق أيام السباحة مع الصديقات",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#FAF8F5",
+  "theme_color": "#9B8EC6",
+  "orientation": "portrait",
+  "dir": "rtl",
+  "lang": "ar",
+  "icons": [
+    { "src": "/icon.svg", "sizes": "any", "type": "image/svg+xml" }
+  ]
+}

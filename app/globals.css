@@ -1,0 +1,40 @@
+@import "tailwindcss";
+
+@theme {
+  --color-lavender-50: #F5F2FC;
+  --color-lavender-100: #EBE5F9;
+  --color-lavender-200: #D5CCF0;
+  --color-lavender-300: #BFB2E7;
+  --color-lavender-400: #A999DD;
+  --color-lavender-500: #9B8EC6;
+  --color-lavender-600: #7D72A5;
+  --color-lavender-700: #5F5685;
+  --color-lavender-800: #413B65;
+  --color-lavender-900: #2D2B3D;
+  --color-mint-50: #F0FDF8;
+  --color-mint-100: #D4F5E8;
+  --color-mint-200: #A8EBD1;
+  --color-mint-300: #7EC8A8;
+  --color-mint-400: #5FB48F;
+  --color-mint-500: #4A9E79;
+  --color-cream: #FAF8F5;
+  --color-conflict: #D1D5DB;
+  --font-sans: var(--font-cairo), system-ui, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+  -webkit-tap-highlight-color: transparent;
+}
+
+body {
+  background: var(--color-cream);
+  color: var(--color-lavender-900);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+input[type="date"]::-webkit-calendar-picker-indicator {
+  filter: invert(0.5) sepia(1) hue-rotate(220deg);
+  cursor: pointer;
+}
